@@ -81,3 +81,7 @@ Dann http://localhost:5173 öffnen und mit `admin` / `admin` anmelden. Im Dev-Mo
 ## Docker Hub per GitHub Action
 
 [.github/workflows/docker.yml](.github/workflows/docker.yml) testet, baut für `linux/amd64` und `linux/arm64` und pusht `benjaminbiber/tiermaker:latest` bei jedem Push auf `main`/`master` (Tags `v*` zusätzlich als Versions-Tag). Im GitHub-Repo werden dafür die Secrets `DOCKERHUB_USERNAME` und `DOCKERHUB_TOKEN` (Docker-Hub-Access-Token) benötigt.
+
+## Lizenz
+
+MIT – siehe [LICENSE](LICENSE).
